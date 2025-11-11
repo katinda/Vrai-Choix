@@ -1,0 +1,753 @@
+{
+  "romantic_ideas": [
+    {
+      "category": "Dîners & Restaurants",
+      "emoji": "🍽️",
+      "ideas": [
+        {
+          "id": "resto",
+          "theme": "Dîner",
+          "optionA": "Restaurant italien avec vin rouge et chandelles 🍷",
+          "optionB": "Dîner maison 3 plats que je cuisine avec amour 🍳",
+          "message": "Ce soir, c'est toi qui décides... et je suis prêt pour les deux !"
+        },
+        {
+          "id": "resto2",
+          "theme": "Dîner",
+          "optionA": "Restaurant thaï avec pad thaï et curry 🍜",
+          "optionB": "Mafé ou Yassa poulet maison préparé avec amour 🍛",
+          "message": "Un repas délicieux t'attend... mais lequel ?"
+        },
+        {
+          "id": "resto3",
+          "theme": "Dîner",
+          "optionA": "Restaurant gastronomique en tenue chic 👗",
+          "optionB": "Pique-nique romantique au parc avec panier préparé 🧺",
+          "message": "Deux ambiances, un seul but : te faire plaisir !"
+        },
+        {
+          "id": "resto4",
+          "theme": "Dîner",
+          "optionA": "Brunch du dimanche dans un café cosy ☕",
+          "optionB": "Petit-déjeuner au lit que je te prépare 🥐",
+          "message": "Comment veux-tu commencer cette journée ensemble ?"
+        },
+        {
+          "id": "resto5",
+          "theme": "Dîner",
+          "optionA": "Restaurant mexicain avec margaritas 🌮",
+          "optionB": "Tacos maison avec toutes les garnitures 🌯",
+          "message": "Épicé ou pas, l'important c'est d'être ensemble !"
+        },
+        {
+          "id": "resto6",
+          "theme": "Dîner",
+          "optionA": "Restaurant indien avec naans et curry 🍛",
+          "optionB": "Pizza maison avec tous les ingrédients que tu aimes 🍕",
+          "message": "Exotique ou classique ? Les deux seront délicieux !"
+        },
+        {
+          "id": "resto7",
+          "theme": "Dîner",
+          "optionA": "Restaurant chinois avec baguettes et tout le spectacle 🥢",
+          "optionB": "Wok maison que je prépare devant toi 🥘",
+          "message": "Asie à l'extérieur ou à la maison ? Tu choisis !"
+        },
+        {
+          "id": "resto8",
+          "theme": "Dîner",
+          "optionA": "Brunch champagne dans un hôtel chic 🥂",
+          "optionB": "Crêpes maison avec toutes les garnitures 🥞",
+          "message": "Luxe ou cocooning ? Avec toi, tout est parfait !"
+        },
+        {
+          "id": "resto9",
+          "theme": "Dîner",
+          "optionA": "Restaurant africain avec thiéboudienne et attiéké 🍛",
+          "optionB": "Ndolé ou DG (poulet directeur général) maison 🍗",
+          "message": "Saveurs africaines authentiques... quelle version préfères-tu ?"
+        },
+        {
+          "id": "resto10",
+          "theme": "Dîner",
+          "optionA": "Food truck gourmet et pique-nique urbain 🚚",
+          "optionB": "Barbecue maison avec grillades que je m'occupe 🍖",
+          "message": "Street food ou chef à domicile ? Tu décides !"
+        },
+        {
+          "id": "resto11",
+          "theme": "Dîner",
+          "optionA": "Restaurant africain : poulet braisé et aloco 🍗",
+          "optionB": "Riz jollof maison avec plantain frit 🍚",
+          "message": "Saveurs africaines garanties... quelle version préfères-tu ?"
+        },
+        {
+          "id": "resto12",
+          "theme": "Dîner",
+          "optionA": "Maquis africain avec poulet bicyclette et attiéké 🐔",
+          "optionB": "Sauce arachide avec viande et riz parfumé maison 🥜",
+          "message": "Cuisine de chez nous... resto ou maison ?"
+        },
+        {
+          "id": "resto13",
+          "theme": "Dîner",
+          "optionA": "Restaurant congolais : Poulet à la moambe avec fufu 🍗",
+          "optionB": "Moambe maison que je prépare avec amour 🥘",
+          "message": "Goût du pays... resto ou ta cuisine préférée ?"
+        },
+        {
+          "id": "resto14",
+          "theme": "Dîner",
+          "optionA": "Pondu (feuilles de manioc) avec makayabu au resto 🌿",
+          "optionB": "Pondu maison avec poisson salé et fufu/riz 🍚",
+          "message": "Plat traditionnel congolais... quelle version veux-tu ?"
+        },
+        {
+          "id": "resto15",
+          "theme": "Dîner",
+          "optionA": "Liboke de viande au restaurant avec kwanga 🫔",
+          "optionB": "Liboke maison que je prépare dans les feuilles 🍃",
+          "message": "Saveurs fumées du Congo... resto ou home made ?"
+        },
+        {
+          "id": "resto16",
+          "theme": "Dîner",
+          "optionA": "Madesu (haricots) et riz au restaurant congolais 🫘",
+          "optionB": "Madesu maison avec viande fumée et piment 🌶️",
+          "message": "Plat réconfortant... où veux-tu le déguster ?"
+        },
+        {
+          "id": "resto17",
+          "theme": "Dîner",
+          "optionA": "Chikwanga et sauce ngai-ngai au resto 🥬",
+          "optionB": "Je prépare la sauce graine avec foufou maison 🌰",
+          "message": "Cuisine authentique congolaise... ta préférence ?"
+        },
+        {
+          "id": "resto18",
+          "theme": "Dîner",
+          "optionA": "Restaurant marocain : tajine agneau aux pruneaux 🍖",
+          "optionB": "Couscous royal maison que je prépare 🥘",
+          "message": "Saveurs du Maroc... resto ou fait maison ?"
+        },
+        {
+          "id": "resto19",
+          "theme": "Dîner",
+          "optionA": "Pastilla au poulet et harira au resto 🥧",
+          "optionB": "Rfissa maison avec msemmen 🍲",
+          "message": "Spécialités marocaines... quelle version veux-tu ?"
+        },
+        {
+          "id": "resto20",
+          "theme": "Dîner",
+          "optionA": "Tangia marrakchia au restaurant 🍯",
+          "optionB": "Kefta tajine avec œufs maison 🥚",
+          "message": "Cuisine marocaine authentique... ton choix ?"
+        },
+        {
+          "id": "snack1",
+          "theme": "Dîner",
+          "optionA": "Burgers gourmet au resto 🍔",
+          "optionB": "Pizzas à partager devant un film 🍕",
+          "message": "Soirée snack décontractée... burger ou pizza ?"
+        },
+        {
+          "id": "snack2",
+          "theme": "Dîner",
+          "optionA": "Sandwichs/wraps au resto branché 🌯",
+          "optionB": "Tapas et planches à partager 🧆",
+          "message": "Envie de grignoter... quel style ?"
+        },
+        {
+          "id": "snack3",
+          "theme": "Dîner",
+          "optionA": "Fast-food comfort food 🍟",
+          "optionB": "Plateau de snacks variés maison 🥨",
+          "message": "Soirée décontractée... on grignote quoi ?"
+        }
+      ]
+    },
+    {
+      "category": "Sorties & Activités",
+      "emoji": "🎭",
+      "ideas": [
+        {
+          "id": "cinema",
+          "theme": "Sortie",
+          "optionA": "Cinéma pour voir le dernier film romantique 🎬",
+          "optionB": "Balade nocturne sous les étoiles avec chocolat chaud ✨",
+          "message": "Une soirée ensemble, peu importe laquelle, sera parfaite !"
+        },
+        {
+          "id": "sortie2",
+          "theme": "Sortie",
+          "optionA": "Concert ou spectacle (j'ai déjà les places) 🎵",
+          "optionB": "Soirée karaoké juste nous deux à la maison 🎤",
+          "message": "De la musique et toi... que demander de plus ?"
+        },
+        {
+          "id": "sortie3",
+          "theme": "Sortie",
+          "optionA": "Musée ou exposition d'art 🎨",
+          "optionB": "Après-midi shopping ensemble (mon portefeuille est prêt) 🛍️",
+          "message": "Culture ou shopping ? Tu décides !"
+        },
+        {
+          "id": "sortie4",
+          "theme": "Sortie",
+          "optionA": "Escape game en duo 🔐",
+          "optionB": "Soirée jeux de société cocooning à la maison 🎲",
+          "message": "Prête à relever un défi avec moi ?"
+        },
+        {
+          "id": "sortie5",
+          "theme": "Sortie",
+          "optionA": "Parc d'attractions pour la journée 🎢",
+          "optionB": "Zoo ou aquarium en amoureux 🐧",
+          "message": "Une journée d'aventure nous attend... où allons-nous ?"
+        },
+        {
+          "id": "sortie6",
+          "theme": "Sortie",
+          "optionA": "Bowling ou billard avec défis rigolos 🎳",
+          "optionB": "Patinoire main dans la main ⛸️",
+          "message": "Un peu de compétition amicale, ça te dit ?"
+        },
+        {
+          "id": "sortie7",
+          "theme": "Sortie",
+          "optionA": "Soirée télévision à la maison 📺",
+          "optionB": "Cinéma pour voir un film sur grand écran 🎬",
+          "message": "Soirée détente... à la maison ou au cinéma ?"
+        },
+        {
+          "id": "sortie8",
+          "theme": "Sortie",
+          "optionA": "Soirée stand-up comedy 😂",
+          "optionB": "Marathon de comédies à la maison 📺",
+          "message": "Rires garantis... mais où ?"
+        },
+        {
+          "id": "sortie9",
+          "theme": "Sortie",
+          "optionA": "Visite de vignoble avec dégustation 🍇",
+          "optionB": "Cours d'œnologie à domicile avec charcuteries et olives 🫒",
+          "message": "Découvrons les vins ensemble... à ta façon !"
+        },
+        {
+          "id": "sortie10",
+          "theme": "Sortie",
+          "optionA": "Marché nocturne ou fête foraine 🎪",
+          "optionB": "Soirée astronomie avec télescope 🔭",
+          "message": "Foule joyeuse ou intimité étoilée ?"
+        }
+      ]
+    },
+    {
+      "category": "Week-ends & Voyages",
+      "emoji": "🏖️",
+      "ideas": [
+        {
+          "id": "weekend",
+          "theme": "Week-end",
+          "optionA": "Chalet à la montagne avec cheminée et chocolat chaud ⛷️",
+          "optionB": "Maison de plage avec couchers de soleil 🏖️",
+          "message": "Un week-end rien qu'à nous deux... où veux-tu aller ?"
+        },
+        {
+          "id": "weekend2",
+          "theme": "Week-end",
+          "optionA": "City-trip surprise dans une capitale européenne ✈️",
+          "optionB": "Week-end nature dans un gîte romantique 🏡",
+          "message": "Ville ou campagne ? L'aventure commence !"
+        },
+        {
+          "id": "weekend3",
+          "theme": "Week-end",
+          "optionA": "Spa & bien-être tout le week-end 💆",
+          "optionB": "Week-end sportif : rando, vélo, nature 🚴",
+          "message": "Détente ou action ? Les deux seront magiques !"
+        },
+        {
+          "id": "weekend4",
+          "theme": "Week-end",
+          "optionA": "Nuit insolite : cabane dans les arbres 🌳",
+          "optionB": "Hôtel de luxe avec room service 🏨",
+          "message": "Aventure ou confort ? Tu choisis notre nid d'amour !"
+        },
+        {
+          "id": "weekend5",
+          "theme": "Week-end",
+          "optionA": "Week-end à la neige : ski et chocolat chaud 🎿",
+          "optionB": "Week-end au bord d'un lac avec canoë 🛶",
+          "message": "Froid ou douceur ? Avec toi, tout est parfait !"
+        },
+        {
+          "id": "weekend6",
+          "theme": "Week-end",
+          "optionA": "Road trip spontané sans destination précise 🚗",
+          "optionB": "Staycation luxe : transformer la maison en resort 🏠",
+          "message": "Aventure routière ou cocooning royal ?"
+        },
+        {
+          "id": "weekend7",
+          "theme": "Week-end",
+          "optionA": "Week-end œnologique dans les vignobles 🍷",
+          "optionB": "Week-end gastronomique avec restaurants étoilés ⭐",
+          "message": "Vin ou cuisine ? Les deux sont délicieux !"
+        },
+        {
+          "id": "weekend8",
+          "theme": "Week-end",
+          "optionA": "Camping sauvage sous les étoiles ⛺",
+          "optionB": "Glamping de luxe avec tout le confort 🎪",
+          "message": "Nature brute ou nature chic ?"
+        },
+        {
+          "id": "weekend9",
+          "theme": "Week-end",
+          "optionA": "Week-end culturel : châteaux et musées 🏰",
+          "optionB": "Week-end festival : musique et ambiance 🎶",
+          "message": "Histoire ou modernité ? Créons des souvenirs !"
+        },
+        {
+          "id": "weekend10",
+          "theme": "Week-end",
+          "optionA": "Île paradisiaque avec plage privée 🌴",
+          "optionB": "Montagne isolée avec vue panoramique 🏔️",
+          "message": "Paradis tropical ou sommet majestueux ?"
+        }
+      ]
+    },
+    {
+      "category": "Cadeaux & Surprises",
+      "emoji": "🎁",
+      "ideas": [
+        {
+          "id": "cadeau",
+          "theme": "Cadeau",
+          "optionA": "Bijou que j'ai choisi spécialement pour toi 💎",
+          "optionB": "Journée spa avec massage en duo 💅",
+          "message": "Tu mérites d'être gâtée... mais comment ?"
+        },
+        {
+          "id": "cadeau2",
+          "theme": "Cadeau",
+          "optionA": "Séance photo de couple professionnelle 📸",
+          "optionB": "Album photo personnalisé de nos souvenirs 📖",
+          "message": "Pour immortaliser notre amour... à ta manière !"
+        },
+        {
+          "id": "cadeau3",
+          "theme": "Cadeau",
+          "optionA": "Cours de cuisine/danse/poterie ensemble 👩‍🍳",
+          "optionB": "Coffret cadeau surprise (j'ai une idée en tête) 🎁",
+          "message": "Expérience ou surprise ? Tu décides !"
+        },
+        {
+          "id": "cadeau4",
+          "theme": "Cadeau",
+          "optionA": "Parfum ou produit de beauté de ton choix 💄",
+          "optionB": "Tenue ou accessoire shopping spree 👗",
+          "message": "Pour que tu te sentes encore plus belle qu'avant !"
+        },
+        {
+          "id": "cadeau5",
+          "theme": "Cadeau",
+          "optionA": "Plante ou fleurs toutes les semaines pendant 1 mois 🌹",
+          "optionB": "Lettre d'amour écrite à la main chaque jour pendant 1 semaine 💌",
+          "message": "Des attentions régulières pour te rappeler mon amour..."
+        },
+        {
+          "id": "cadeau6",
+          "theme": "Cadeau",
+          "optionA": "Montre ou accessoire de luxe ⌚",
+          "optionB": "Weekend surprise tout compris 🎫",
+          "message": "Élégance permanente ou aventure inoubliable ?"
+        },
+        {
+          "id": "cadeau7",
+          "theme": "Cadeau",
+          "optionA": "Abonnement mensuel beauté/bien-être 💆‍♀️",
+          "optionB": "Tech gadget que tu veux depuis longtemps 📱",
+          "message": "Bien-être ou high-tech ? Tu mérites tout !"
+        },
+        {
+          "id": "cadeau8",
+          "theme": "Cadeau",
+          "optionA": "Tableau ou œuvre d'art personnalisée 🖼️",
+          "optionB": "Instrument de musique pour réaliser ton rêve 🎸",
+          "message": "Art visuel ou musical ? Exprime-toi !"
+        },
+        {
+          "id": "cadeau9",
+          "theme": "Cadeau",
+          "optionA": "Livre rare ou édition collector de ton auteur préféré 📚",
+          "optionB": "E-reader avec tous les livres que tu veux 📖",
+          "message": "Classique tangible ou bibliothèque infinie ?"
+        },
+        {
+          "id": "cadeau10",
+          "theme": "Cadeau",
+          "optionA": "Expérience unique : saut en parachute, montgolfière... 🪂",
+          "optionB": "Cours privés de ce que tu as toujours voulu apprendre 🎓",
+          "message": "Adrénaline ou apprentissage ? Réalise ton rêve !"
+        }
+      ]
+    },
+    {
+      "category": "Activités Romantiques",
+      "emoji": "💆",
+      "ideas": [
+        {
+          "id": "massage",
+          "theme": "Activité",
+          "optionA": "Je te fais un massage relaxant aux chandelles 💆‍♀️",
+          "optionB": "Bain chaud avec bulles, pétales et musique douce 🛁",
+          "message": "Tu mérites de te détendre, chérie... choisis ton moment cocooning !"
+        },
+        {
+          "id": "activite2",
+          "theme": "Activité",
+          "optionA": "Soirée Netflix avec tes séries préférées 📺",
+          "optionB": "Marathon de nos films romantiques favoris 🎬",
+          "message": "Soirée détente... qu'est-ce qu'on regarde ?"
+        },
+        {
+          "id": "activite3",
+          "theme": "Activité",
+          "optionA": "Cours de danse privé chez nous 💃",
+          "optionB": "Karaoké et chansons d'amour à tue-tête 🎶",
+          "message": "On danse ou on chante ? De toute façon, je t'aime !"
+        },
+        {
+          "id": "activite4",
+          "theme": "Activité",
+          "optionA": "Atelier cuisine ensemble : je suis ton assistant 👨‍🍳",
+          "optionB": "Atelier pâtisserie : on fait des desserts 🧁",
+          "message": "Salé ou sucré ? On va s'amuser en cuisine !"
+        },
+        {
+          "id": "activite5",
+          "theme": "Activité",
+          "optionA": "Soirée stargazing avec télescope et couvertures 🔭",
+          "optionB": "Feu de camp avec marshmallows et guitare 🔥",
+          "message": "Sous les étoiles, avec toi... magique !"
+        },
+        {
+          "id": "activite6",
+          "theme": "Activité",
+          "optionA": "Séance photo Instagram dans des lieux canons 📱",
+          "optionB": "Journée cocooning : pyjama, bouffe, rien d'autre 🥱",
+          "message": "Active ou relax ? Les deux sont parfaits avec toi !"
+        },
+        {
+          "id": "activite7",
+          "theme": "Activité",
+          "optionA": "Soirée peinture ou dessin en duo 🎨",
+          "optionB": "Construction de puzzle géant ensemble 🧩",
+          "message": "Créatif ou stratégique ? Amusons-nous !"
+        },
+        {
+          "id": "activite8",
+          "theme": "Activité",
+          "optionA": "Yoga de couple au lever du soleil 🧘‍♀️",
+          "optionB": "Séance meditation et relaxation guidée 🕉️",
+          "message": "Connexion corps-esprit... ensemble !"
+        },
+        {
+          "id": "activite9",
+          "theme": "Activité",
+          "optionA": "Jardinage : on plante notre petit jardin 🌱",
+          "optionB": "Bricolage créatif : on décore la maison 🔨",
+          "message": "Main verte ou main bricoleuse ?"
+        },
+        {
+          "id": "activite10",
+          "theme": "Activité",
+          "optionA": "Photoshoot romantique amateur à la maison 📷",
+          "optionB": "Session de jeux vidéo coop en duo 🎮",
+          "message": "Romantisme classique ou moderne ? À toi !"
+        }
+      ]
+    },
+    {
+      "category": "Films & Séries",
+      "emoji": "🎬",
+      "ideas": [
+        {
+          "id": "film",
+          "theme": "Film",
+          "optionA": "Film d'horreur (je te protégerai) 😱",
+          "optionB": "Comédie romantique avec pop-corn 🍿",
+          "message": "Frissons ou fous rires ? Choisis notre soirée !"
+        },
+        {
+          "id": "film2",
+          "theme": "Film",
+          "optionA": "Marathon Disney/Pixar toute la soirée 🦁",
+          "optionB": "Série Netflix qu'on commence ensemble 📺",
+          "message": "Nostalgie ou découverte ? On se fait une soirée !"
+        },
+        {
+          "id": "film3",
+          "theme": "Film",
+          "optionA": "Film d'action explosif 💥",
+          "optionB": "Drame romantique avec mouchoirs 😢",
+          "message": "Action ou émotions ? Je suis prêt pour tout !"
+        },
+        {
+          "id": "film4",
+          "theme": "Film",
+          "optionA": "Classiques du cinéma en noir et blanc 🎞️",
+          "optionB": "Derniers blockbusters en HD 🍿",
+          "message": "Vintage ou moderne ? Le cinéma nous attend !"
+        },
+        {
+          "id": "film5",
+          "theme": "Film",
+          "optionA": "Documentaire fascinant sur un sujet passionnant 🌍",
+          "optionB": "Série de fantasy/sci-fi pour s'évader 🚀",
+          "message": "Réalité captivante ou fiction épique ?"
+        },
+        {
+          "id": "film6",
+          "theme": "Film",
+          "optionA": "Binge-watch d'une saison entière 📺",
+          "optionB": "Film culte qu'on n'a jamais vu ensemble 🎬",
+          "message": "Marathon intensif ou découverte unique ?"
+        },
+        {
+          "id": "film7",
+          "theme": "Film",
+          "optionA": "Anime japonais avec sous-titres 🇯🇵",
+          "optionB": "Comédie française qui fait rire 🇫🇷",
+          "message": "Exotisme asiatique ou humour local ?"
+        },
+        {
+          "id": "film8",
+          "theme": "Film",
+          "optionA": "Thriller psychologique qui fait réfléchir 🧠",
+          "optionB": "Feel-good movie qui réchauffe le cœur ❤️",
+          "message": "Tension intellectuelle ou bonheur simple ?"
+        }
+      ]
+    },
+    {
+      "category": "Attentions Quotidiennes",
+      "emoji": "🏡",
+      "ideas": [
+        {
+          "id": "quotidien",
+          "theme": "Activité",
+          "optionA": "Je fais le ménage complet pendant que tu te détends 🧹",
+          "optionB": "Je cuisine ton plat préféré ce soir 🍝",
+          "message": "Laisse-moi m'occuper de toi aujourd'hui !"
+        },
+        {
+          "id": "quotidien2",
+          "theme": "Activité",
+          "optionA": "Petit-déjeuner surprise au lit demain matin ☕",
+          "optionB": "Dessert surprise ce soir après le dîner 🍰",
+          "message": "Une petite douceur pour toi... maintenant ou demain ?"
+        },
+        {
+          "id": "quotidien3",
+          "theme": "Activité",
+          "optionA": "Je te lis une histoire avant de dormir 📚",
+          "optionB": "Je te chante une chanson (même si je chante mal) 🎵",
+          "message": "Pour t'endormir avec le sourire..."
+        },
+        {
+          "id": "quotidien4",
+          "theme": "Activité",
+          "optionA": "Je te dessine un portrait (version amateur) ✏️",
+          "optionB": "Je t'écris un poème d'amour 💝",
+          "message": "Art ou poésie ? Les deux viennent du cœur !"
+        },
+        {
+          "id": "quotidien5",
+          "theme": "Activité",
+          "optionA": "Je fais toutes les courses de la semaine ��️",
+          "optionB": "Je m'occupe de toute la lessive et repassage 👕",
+          "message": "Corvées ? Pas pour toi aujourd'hui !"
+        },
+        {
+          "id": "quotidien6",
+          "theme": "Activité",
+          "optionA": "Je prépare ton bain parfait avec tout ce qu'il faut 🛁",
+          "optionB": "Je te fais un soin du visage maison 🧖‍♀️",
+          "message": "Moment spa à domicile... ta version ?"
+        },
+        {
+          "id": "quotidien7",
+          "theme": "Activité",
+          "optionA": "Je range ta voiture et fais le plein ⛽",
+          "optionB": "J'organise et range ton dressing 👗",
+          "message": "Quelle tâche puis-je t'enlever aujourd'hui ?"
+        },
+        {
+          "id": "quotidien8",
+          "theme": "Activité",
+          "optionA": "Réveil doux avec câlins et bisous ☀️",
+          "optionB": "Message d'amour surprise pendant ta journée 📱",
+          "message": "Comment veux-tu que je te fasse sourire ?"
+        }
+      ]
+    },
+    {
+      "category": "Dates Créatives",
+      "emoji": "💝",
+      "ideas": [
+        {
+          "id": "date",
+          "theme": "Sortie",
+          "optionA": "Coucher de soleil en hauteur avec vue panoramique 🌅",
+          "optionB": "Lever de soleil avec café et viennoiseries 🌄",
+          "message": "Début ou fin de journée ? Admirons ensemble !"
+        },
+        {
+          "id": "date2",
+          "theme": "Sortie",
+          "optionA": "Marché local et courses ensemble pour la semaine 🥬",
+          "optionB": "Librairie et on s'achète chacun un livre 📚",
+          "message": "Simple mais ensemble... c'est ça le bonheur !"
+        },
+        {
+          "id": "date3",
+          "theme": "Sortie",
+          "optionA": "Café en terrasse pour papoter pendant des heures ☕",
+          "optionB": "Glacier et balade main dans la main 🍦",
+          "message": "Douceur garantie... quelle version préfères-tu ?"
+        },
+        {
+          "id": "date4",
+          "theme": "Sortie",
+          "optionA": "Jardin botanique ou parc fleuri 🌺",
+          "optionB": "Balade à vélo le long de la rivière 🚲",
+          "message": "Nature et toi... ma combinaison préférée !"
+        },
+        {
+          "id": "date5",
+          "theme": "Sortie",
+          "optionA": "Pique-nique improvisé dans un endroit secret 🧺",
+          "optionB": "Goûter romantique dans un salon de thé 🫖",
+          "message": "Aventure nature ou élégance cosy ?"
+        },
+        {
+          "id": "date6",
+          "theme": "Sortie",
+          "optionA": "Drive-in ou cinéma en voiture à l'ancienne 🚗",
+          "optionB": "Projection privée à la maison avec home cinéma 🏠",
+          "message": "Nostalgie rétro ou confort moderne ?"
+        },
+        {
+          "id": "date7",
+          "theme": "Sortie",
+          "optionA": "Atelier de couple : poterie, peinture, cuisine... 🎨",
+          "optionB": "Dégustation de vins et tapas variées 🍷",
+          "message": "Créatif ou gastronomique ?"
+        },
+        {
+          "id": "date8",
+          "theme": "Sortie",
+          "optionA": "Promenade en bateau ou pédalo 🚣",
+          "optionB": "Randonnée facile avec pique-nique au sommet ⛰️",
+          "message": "Eau calme ou hauteur inspirante ?"
+        },
+        {
+          "id": "date9",
+          "theme": "Sortie",
+          "optionA": "Visite guidée touristique de notre propre ville 🗺️",
+          "optionB": "Exploration urbex de lieux abandonnés 🏚️",
+          "message": "Touristes dans notre ville ou explorateurs urbains ?"
+        },
+        {
+          "id": "date10",
+          "theme": "Sortie",
+          "optionA": "After-work cocktails en terrasse 🍹",
+          "optionB": "Apéro maison sur le balcon/jardin 🥂",
+          "message": "Ambiance bar ou intimité maison ?"
+        }
+      ]
+    },
+    {
+      "category": "Surprises Originales",
+      "emoji": "✨",
+      "ideas": [
+        {
+          "id": "surprise",
+          "theme": "Cadeau",
+          "optionA": "Lettre cachée dans ton sac avec 10 raisons de t'aimer 💌",
+          "optionB": "Playlist personnalisée de 'nos chansons' 🎵",
+          "message": "Une surprise qui vient du cœur..."
+        },
+        {
+          "id": "surprise2",
+          "theme": "Cadeau",
+          "optionA": "Jar de 365 petits mots doux (un par jour) 📝",
+          "optionB": "Vidéo montage de nos meilleurs moments 🎥",
+          "message": "Pour te rappeler chaque jour à quel point je t'aime !"
+        },
+        {
+          "id": "surprise3",
+          "theme": "Activité",
+          "optionA": "Chasse au trésor romantique dans la maison 🗺️",
+          "optionB": "Soirée mystère : je te bande les yeux et te guide 🎭",
+          "message": "Mystère et aventure... avec moi comme guide !"
+        },
+        {
+          "id": "surprise4",
+          "theme": "Cadeau",
+          "optionA": "Capsule temporelle de notre amour à ouvrir dans 10 ans ⏰",
+          "optionB": "Livre 'L'histoire de nous' écrit et illustré par moi 📖",
+          "message": "Pour l'éternité ou pour maintenant ?"
+        },
+        {
+          "id": "surprise5",
+          "theme": "Activité",
+          "optionA": "Journée où je dis OUI à tout ce que tu demandes ✅",
+          "optionB": "Soirée jeu de rôle : on est des inconnus qui se rencontrent 🎭",
+          "message": "Super pouvoir ou jeu romantique ?"
+        },
+        {
+          "id": "surprise6",
+          "theme": "Cadeau",
+          "optionA": "Star nommée à ton nom dans le ciel ⭐",
+          "optionB": "Arbre planté à notre nom quelque part 🌳",
+          "message": "Ciel étoilé ou terre vivante ?"
+        },
+        {
+          "id": "surprise7",
+          "theme": "Activité",
+          "optionA": "Re-création de notre premier rendez-vous à l'identique 💕",
+          "optionB": "Date surprise où tu ne sais rien jusqu'au dernier moment 🎁",
+          "message": "Nostalgie ou mystère total ?"
+        },
+        {
+          "id": "surprise8",
+          "theme": "Cadeau",
+          "optionA": "Portrait de nous peint par un artiste local 🖼️",
+          "optionB": "Chanson écrite spécialement pour toi (avec musicien) 🎸",
+          "message": "Art visuel ou musical immortalisé ?"
+        },
+        {
+          "id": "surprise9",
+          "theme": "Activité",
+          "optionA": "Soirée 'temps à l'envers' : on vit tout à l'envers ⏮️",
+          "optionB": "Date sans téléphone : juste nous deux vraiment présents 📵",
+          "message": "Folie créative ou connexion pure ?"
+        },
+        {
+          "id": "surprise10",
+          "theme": "Cadeau",
+          "optionA": "Box mensuelle surprise pendant 6 mois 📦",
+          "optionB": "Pass illimité d'activités pour nous deux 🎟️",
+          "message": "Surprises régulières ou liberté totale ?"
+        }
+      ]
+    }
+  ],
+  "total_ideas": 113,
+  "categories": 9
+}

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vrai Choix - Générateur de Moments Galants</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        romantic: {
+                            pink: '#F8B4D9',
+                            blue: '#B4D7F8',
+                            beige: '#F5E6D3',
+                            dark: '#4A4A4A'
+                        }
+                    },
+                    fontFamily: {
+                        handwriting: ['Brush Script MT', 'cursive'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-romantic-beige via-white to-romantic-pink min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-blur-sm shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-3xl">❤️</span>
+                <h1 class="text-2xl font-bold text-romantic-dark">Vrai Choix</h1>
+            </div>
+            <div class="flex space-x-4">
+                <button onclick="showSection('create')" class="nav-btn px-4 py-2 rounded-full hover:bg-romantic-pink transition">Créer un Choix</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="container mx-auto px-4 py-16 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-5xl font-bold text-romantic-dark mb-6">
+                Transformez vos choix en moments adorables ✨
+            </h2>
+            <p class="text-xl text-gray-700 mb-8">
+                Un générateur de "vrais choix" romantiques et drôles où vous proposez deux options réelles, elle choisit, et vous créez un souvenir magique à partager.
+            </p>
+            <button onclick="showSection('create')" class="bg-gradient-to-r from-romantic-pink to-romantic-blue text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-lg transform hover:scale-105 transition">
+                Commencer Maintenant 💕
+            </button>
+        </div>
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+            <div class="bg-white/60 p-6 rounded-xl shadow-md">
+                <div class="text-4xl mb-3">📝</div>
+                <h3 class="font-bold text-lg mb-2">Créez</h3>
+                <p class="text-gray-600">Proposez 2 vrais choix</p>
+            </div>
+            <div class="bg-white/60 p-6 rounded-xl shadow-md">
+                <div class="text-4xl mb-3">💖</div>
+                <h3 class="font-bold text-lg mb-2">Elle choisit</h3>
+                <p class="text-gray-600">Partagez le lien unique</p>
+            </div>
+            <div class="bg-white/60 p-6 rounded-xl shadow-md">
+                <div class="text-4xl mb-3">🎉</div>
+                <h3 class="font-bold text-lg mb-2">Partagez</h3>
+                <p class="text-gray-600">Image ou vidéo adorable</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Create Section -->
+    <section id="create" class="hidden container mx-auto px-4 py-16">
+        <div class="max-w-2xl mx-auto bg-white rounded-2xl shadow-2xl p-8">
+            <h2 class="text-3xl font-bold text-romantic-dark mb-6 text-center">
+                Créateur de "Vrai Choix" 💌
+            </h2>
+
+            <!-- Theme Selection -->
+            <div class="mb-6">
+                <label class="block text-gray-700 font-semibold mb-3">Choisissez un thème :</label>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
+                    <button onclick="selectTheme('Dîner', event)" class="theme-btn p-3 rounded-lg border-2 border-gray-200 hover:border-romantic-pink transition">
+                        🍽️ Dîner
+                    </button>
+                    <button onclick="selectTheme('Sortie', event)" class="theme-btn p-3 rounded-lg border-2 border-gray-200 hover:border-romantic-pink transition">
+                        🎭 Sortie
+                    </button>
+                    <button onclick="selectTheme('Cadeau', event)" class="theme-btn p-3 rounded-lg border-2 border-gray-200 hover:border-romantic-pink transition">
+                        🎁 Cadeau
+                    </button>
+                    <button onclick="selectTheme('Week-end', event)" class="theme-btn p-3 rounded-lg border-2 border-gray-200 hover:border-romantic-pink transition">
+                        🏖️ Week-end
+                    </button>
+                    <button onclick="selectTheme('Activité', event)" class="theme-btn p-3 rounded-lg border-2 border-gray-200 hover:border-romantic-pink transition">
+                        ⚽ Activité
+                    </button>
+                    <button onclick="selectTheme('Film', event)" class="theme-btn p-3 rounded-lg border-2 border-gray-200 hover:border-romantic-pink transition">
+                        🎬 Film
+                    </button>
+                </div>
+                <input type="hidden" id="selectedTheme" value="">
+            </div>
+
+            <!-- Options Input -->
+            <div class="mb-6">
+                <label class="block text-gray-700 font-semibold mb-2">Option A :</label>
+                <input type="text" id="optionA" placeholder="Ex: Resto italien (j'ai réservé)"
+                       class="w-full p-3 border-2 border-gray-200 rounded-lg focus:border-romantic-pink focus:outline-none">
+            </div>
+
+            <div class="mb-6">
+                <label class="block text-gray-700 font-semibold mb-2">Option B :</label>
+                <input type="text" id="optionB" placeholder="Ex: Dîner maison que je cuisine (recette prête)"
+                       class="w-full p-3 border-2 border-gray-200 rounded-lg focus:border-romantic-pink focus:outline-none">
+            </div>
+
+            <!-- Romantic Message -->
+            <div class="mb-6">
+                <label class="block text-gray-700 font-semibold mb-2">Phrase galante :</label>
+                <textarea id="romanticMessage" rows="3" placeholder="Ex: Ce soir, c'est toi qui décides... et je suis prêt pour les deux !"
+                          class="w-full p-3 border-2 border-gray-200 rounded-lg focus:border-romantic-pink focus:outline-none"></textarea>
+            </div>
+
+            <!-- Templates -->
+            <div class="mb-6">
+                <p class="text-sm text-gray-600 mb-2">Ou utilisez un template (50+ idées romantiques) :</p>
+                <select onchange="useTemplate(this.value)" class="w-full p-3 border-2 border-gray-200 rounded-lg focus:border-romantic-pink focus:outline-none">
+                    <option value="">-- Choisir un template (50+) --</option>
+
+                    <optgroup label="🍽️ Dîners">
+                        <option value="resto">Restaurant italien ou dîner 3 plats maison</option>
+                        <option value="resto2">Restaurant thaï ou Mafé/Yassa maison</option>
+                        <option value="resto3">Restaurant gastronomique ou pique-nique</option>
+                        <option value="resto4">Brunch café ou petit-déj au lit</option>
+                        <option value="resto5">Restaurant mexicain ou tacos maison</option>
+                        <option value="resto6">Restaurant africain ou Ndolé/DG maison</option>
+                        <option value="resto7">Moambe fufu au resto ou maison</option>
+                        <option value="resto8">Pondu makayabu resto ou maison</option>
+                        <option value="resto9">Liboke au resto ou maison</option>
+                        <option value="resto10">Madesu resto ou maison</option>
+                        <option value="resto11">Poulet braisé aloco ou Riz jollof</option>
+                        <option value="resto12">Tajine agneau ou Couscous royal</option>
+                        <option value="resto13">Pastilla/harira ou Rfissa msemmen</option>
+                        <option value="resto14">Tangia ou Kefta tajine œufs</option>
+                        <option value="snack1">Burgers gourmet ou Pizzas film</option>
+                        <option value="snack2">Sandwichs/wraps ou Tapas planches</option>
+                        <option value="snack3">Fast-food ou Plateau snacks maison</option>
+                    </optgroup>
+
+                    <optgroup label="🎭 Sorties & Activités">
+                        <option value="cinema">Cinéma ou balade nocturne</option>
+                        <option value="sortie2">Concert/spectacle ou karaoké maison</option>
+                        <option value="sortie3">Musée ou shopping ensemble</option>
+                        <option value="sortie4">Escape game ou jeux de société</option>
+                        <option value="sortie5">Parc d'attractions ou zoo/aquarium</option>
+                        <option value="sortie6">Bowling/billard ou patinoire</option>
+                        <option value="sortie7">Soirée télévision ou cinéma</option>
+                    </optgroup>
+
+                    <optgroup label="🏖️ Week-ends & Voyages">
+                        <option value="weekend">Montagne cheminée ou plage couchers de soleil</option>
+                        <option value="weekend2">City-trip européen ou gîte nature</option>
+                        <option value="weekend3">Spa bien-être ou week-end sportif</option>
+                        <option value="weekend4">Cabane dans les arbres ou hôtel luxe</option>
+                        <option value="weekend5">Week-end ski ou lac avec canoë</option>
+                    </optgroup>
+
+                    <optgroup label="🎁 Cadeaux & Surprises">
+                        <option value="cadeau">Bijou spécial ou journée spa duo</option>
+                        <option value="cadeau2">Séance photo professionnelle ou album souvenirs</option>
+                        <option value="cadeau3">Cours ensemble ou coffret surprise</option>
+                        <option value="cadeau4">Parfum/beauté ou shopping accessoires</option>
+                        <option value="cadeau5">Fleurs mensuelles ou lettres d'amour quotidiennes</option>
+                        <option value="surprise">Lettre 10 raisons ou playlist personnalisée</option>
+                        <option value="surprise2">Jar 365 mots doux ou vidéo montage</option>
+                        <option value="surprise3">Chasse au trésor ou soirée mystère</option>
+                    </optgroup>
+
+                    <optgroup label="💆 Activités Romantiques">
+                        <option value="massage">Massage chandelles ou bain pétales</option>
+                        <option value="activite2">Netflix tes séries ou marathon films romantiques</option>
+                        <option value="activite3">Cours de danse privé ou karaoké amour</option>
+                        <option value="activite4">Atelier cuisine salé ou pâtisserie sucrée</option>
+                        <option value="activite5">Stargazing télescope ou feu de camp</option>
+                        <option value="activite6">Séance photo Instagram ou journée pyjama</option>
+                        <option value="activite7">Peinture/dessin duo ou puzzle géant</option>
+                    </optgroup>
+
+                    <optgroup label="🎬 Films & Séries">
+                        <option value="film">Film d'horreur (je te protège) ou comédie romantique</option>
+                        <option value="film2">Marathon Disney/Pixar ou nouvelle série Netflix</option>
+                        <option value="film3">Film d'action explosif ou drame romantique</option>
+                    </optgroup>
+
+                    <optgroup label="🏡 Attentions Quotidiennes">
+                        <option value="quotidien">Ménage complet ou cuisine ton plat préféré</option>
+                        <option value="quotidien2">Petit-déj au lit demain ou dessert ce soir</option>
+                        <option value="quotidien3">Lecture histoire ou chanson (mal chantée)</option>
+                        <option value="quotidien4">Portrait dessiné ou poème d'amour</option>
+                    </optgroup>
+
+                    <optgroup label="💝 Dates Créatives">
+                        <option value="date">Coucher de soleil vue panoramique ou lever avec café</option>
+                        <option value="date2">Marché local courses ou librairie livres</option>
+                        <option value="date3">Café terrasse papote ou glacier balade</option>
+                        <option value="date4">Jardin botanique ou balade vélo rivière</option>
+                    </optgroup>
+                </select>
+            </div>
+
+            <!-- Create Button -->
+            <button onclick="createChoice()" class="w-full bg-gradient-to-r from-romantic-pink to-romantic-blue text-white py-4 rounded-full text-lg font-semibold hover:shadow-lg transform hover:scale-105 transition">
+                Créer le Choix 💕
+            </button>
+        </div>
+    </section>
+
+    <!-- Choice Preview Section -->
+    <section id="preview" class="hidden container mx-auto px-4 py-16">
+        <div class="max-w-2xl mx-auto">
+            <div class="bg-white rounded-2xl shadow-2xl p-8 paper-texture">
+                <div id="previewContent" class="text-center">
+                    <!-- Will be filled by JavaScript -->
+                </div>
+
+                <div class="mt-8 space-y-4">
+                    <!-- Bouton principal pour faire choisir -->
+                    <button onclick="goToChoiceNow()" class="w-full bg-gradient-to-r from-romantic-pink to-romantic-blue text-white py-5 rounded-full text-xl font-bold hover:shadow-lg transform hover:scale-105 transition">
+                        💕 Faire choisir maintenant !
+                    </button>
+
+                    <!-- Option de partage par lien (optionnel) -->
+                    <details class="bg-romantic-beige/20 p-4 rounded-lg">
+                        <summary class="cursor-pointer text-sm text-gray-600 font-semibold">
+                            Ou partager le lien à distance 📱
+                        </summary>
+                        <div class="mt-3 flex gap-2">
+                            <input type="text" id="uniqueLink" readonly class="flex-1 p-2 border rounded bg-white text-sm">
+                            <button onclick="copyLink()" class="bg-romantic-blue text-white px-4 py-2 rounded hover:bg-opacity-80 transition">
+                                Copier
+                            </button>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Choice Selection Page -->
+    <section id="choose" class="hidden container mx-auto px-4 py-16">
+        <div class="max-w-2xl mx-auto bg-white rounded-2xl shadow-2xl p-8">
+            <div id="choiceContent" class="text-center mb-8">
+                <!-- Will be filled by JavaScript -->
+            </div>
+
+            <div id="choiceButtons" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Will be filled by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Result Page -->
+    <section id="result" class="hidden container mx-auto px-4 py-16">
+        <div class="max-w-2xl mx-auto bg-white rounded-2xl shadow-2xl p-8 text-center">
+            <div id="resultContent">
+                <!-- Will be filled by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Confetti Container -->
+    <div id="confetti" class="fixed inset-0 pointer-events-none z-50"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
