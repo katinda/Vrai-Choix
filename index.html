@@ -276,6 +276,38 @@
     <!-- Confetti Container -->
     <div id="confetti" class="fixed inset-0 pointer-events-none z-50"></div>
 
+    <!-- Background Music -->
+    <audio id="backgroundMusic" loop>
+        <source src="her/H.E.R. - Every Kind Of Way (Official Video).mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Control Panel -->
+    <div class="fixed bottom-6 right-6 bg-gradient-to-r from-romantic-pink to-romantic-blue text-white rounded-full shadow-lg hover:shadow-xl transition z-50 p-3 flex items-center gap-2">
+        <!-- Rewind Button -->
+        <button id="rewindBtn" class="p-2 hover:bg-white/20 rounded-full transition" title="Reculer 10s">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M8.445 14.832A1 1 0 0010 14v-2.798l5.445 3.63A1 1 0 0017 14V6a1 1 0 00-1.555-.832L10 8.798V6a1 1 0 00-1.555-.832l-6 4a1 1 0 000 1.664l6 4z"/>
+            </svg>
+        </button>
+
+        <!-- Play/Pause Button -->
+        <button id="musicToggle" class="p-2 hover:bg-white/20 rounded-full transition">
+            <svg id="playIcon" class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z"/>
+            </svg>
+            <svg id="pauseIcon" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M5.75 3a.75.75 0 00-.75.75v12.5c0 .414.336.75.75.75h1.5a.75.75 0 00.75-.75V3.75A.75.75 0 007.25 3h-1.5zM12.75 3a.75.75 0 00-.75.75v12.5c0 .414.336.75.75.75h1.5a.75.75 0 00.75-.75V3.75a.75.75 0 00-.75-.75h-1.5z"/>
+            </svg>
+        </button>
+
+        <!-- Forward Button -->
+        <button id="forwardBtn" class="p-2 hover:bg-white/20 rounded-full transition" title="Avancer 10s">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M4.555 5.168A1 1 0 003 6v8a1 1 0 001.555.832L10 11.202V14a1 1 0 001.555.832l6-4a1 1 0 000-1.664l-6-4A1 1 0 0010 6v2.798l-5.445-3.63z"/>
+            </svg>
+        </button>
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>

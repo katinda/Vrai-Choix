@@ -913,3 +913,69 @@ style.textContent = `
     }
 `;
 document.head.appendChild(style);
+
+// Background Music Control
+const backgroundMusic = document.getElementById('backgroundMusic');
+const musicToggle = document.getElementById('musicToggle');
+const playIcon = document.getElementById('playIcon');
+const pauseIcon = document.getElementById('pauseIcon');
+const rewindBtn = document.getElementById('rewindBtn');
+const forwardBtn = document.getElementById('forwardBtn');
+let isMusicPlaying = false;
+
+// Function to toggle music
+function toggleMusic() {
+    if (isMusicPlaying) {
+        backgroundMusic.pause();
+        playIcon.classList.remove('hidden');
+        pauseIcon.classList.add('hidden');
+        isMusicPlaying = false;
+    } else {
+        backgroundMusic.play().catch(error => {
+            console.log('Autoplay prevented:', error);
+            showToast('Cliquez sur le bouton pour démarrer la musique 🎵', 'info');
+        });
+        playIcon.classList.add('hidden');
+        pauseIcon.classList.remove('hidden');
+        isMusicPlaying = true;
+    }
+}
+
+// Function to rewind 10 seconds
+function rewindMusic() {
+    backgroundMusic.currentTime = Math.max(0, backgroundMusic.currentTime - 10);
+}
+
+// Function to forward 10 seconds
+function forwardMusic() {
+    backgroundMusic.currentTime = Math.min(backgroundMusic.duration, backgroundMusic.currentTime + 10);
+}
+
+// Add click event to music control buttons
+musicToggle.addEventListener('click', toggleMusic);
+rewindBtn.addEventListener('click', rewindMusic);
+forwardBtn.addEventListener('click', forwardMusic);
+
+// Try to autoplay music when page loads (may be blocked by browser)
+window.addEventListener('load', () => {
+    // Try to play with a slight delay
+    setTimeout(() => {
+        backgroundMusic.play()
+            .then(() => {
+                playIcon.classList.add('hidden');
+                pauseIcon.classList.remove('hidden');
+                isMusicPlaying = true;
+            })
+            .catch(error => {
+                console.log('Autoplay blocked:', error);
+                // Show a subtle hint that music is available
+            });
+    }, 500);
+});
+
+// Handle music ending (it loops, but just in case)
+backgroundMusic.addEventListener('ended', () => {
+    playIcon.classList.remove('hidden');
+    pauseIcon.classList.add('hidden');
+    isMusicPlaying = false;
+});
